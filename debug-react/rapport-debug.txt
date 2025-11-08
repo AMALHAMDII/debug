@@ -1,0 +1,22 @@
+# Rapport de Débogage – Amal Hamdi
+
+## Objectif
+Identifier et corriger les erreurs d’une application React en utilisant React Developer Tools.
+
+## Outils utilisés
+- React Developer Tools (extension Chrome)
+- VS Code
+- Navigateur Chrome
+
+## Problèmes trouvés
+1. Le bouton ne modifiait pas l’état (`show = !show`)
+2. La prop `bio` n’était pas transmise au composant `Profile`
+
+## Solutions apportées
+1. Remplacement de `show = !show` par `setShow(!show)`
+2. Ajout de `bio={person.bio}` dans le composant `Profile`
+
+## Résultat final
+L’application s’exécute sans erreurs.  
+Les états et props sont corrects dans React Developer Tools.  
+Le bouton affiche ou masque le profil correctement.
